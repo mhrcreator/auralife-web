@@ -1,0 +1,275 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Geist:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Backgrounds */
+  --bg-base: #0D0D0F;
+  --bg-panel: #131316;
+  --bg-panel-hover: #1A1A1F;
+  --bg-input: #0D0D0F;
+
+  /* Borders */
+  --border-default: #2A2A30;
+  --border-subtle: #1E1E24;
+  --border-accent: #7C3AED;
+
+  /* Text */
+  --text-primary: #F4F4F5;
+  --text-secondary: #A1A1AA;
+  --text-dim: #52525B;
+  --text-accent: #7C3AED;
+
+  /* Accents */
+  --accent-purple: #7C3AED;
+  --accent-cyan: #06B6D4;
+  --accent-amber: #F59E0B;
+
+  /* Status */
+  --status-pending: #EAB308;
+  --status-active: #22C55E;
+  --status-completed: #3B82F6;
+  --status-overdue: #EF4444;
+
+  /* Priority */
+  --priority-low: #22C55E;
+  --priority-medium: #EAB308;
+  --priority-high: #EF4444;
+}
+
+html {
+  color-scheme: dark;
+  font-size: clamp(14px, 1.2vw, 16px);
+}
+
+body {
+  @apply bg-[#0D0D0F] text-[#F4F4F5] font-body;
+}
+
+/* Shape Picker Animation */
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-[#0D0D0F];
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-[#7C3AED] rounded;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-[#9D6FEE];
+}
+
+/* Noise texture overlay */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' result='noise' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+  opacity: 0.03;
+  pointer-events: none;
+  z-index: 1000;
+  mix-blend-mode: overlay;
+}
+
+/* Scan line hover effect */
+.scan-hover:hover {
+  background-image: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(124, 58, 237, 0.03) 2px,
+    rgba(124, 58, 237, 0.03) 4px
+  );
+}
+
+/* Terminal cursor blink */
+.cursor-blink::after {
+  content: '▋';
+  animation: blink 1s step-end infinite;
+  color: var(--accent-purple);
+}
+
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+/* Typing animation */
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+.typing-animate {
+  overflow: hidden;
+  white-space: nowrap;
+  animation: typing 1.5s steps(40) 0.3s both;
+}
+
+@media (max-width: 480px) {
+  .typing-animate {
+    white-space: normal;
+    animation: none;
+  }
+}
+
+/* Page enter animation */
+.page-enter {
+  animation: pageEnter 0.2s ease-out;
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Pulse animation for signal dots */
+.pulse-1 {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.pulse-2 {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  animation-delay: 0.2s;
+}
+
+.pulse-3 {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  animation-delay: 0.4s;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+/* Card transition */
+.card-transition {
+  @apply transition-all duration-150;
+}
+
+/* Focus states for inputs */
+input,
+textarea,
+select {
+  @apply focus:outline-none focus:ring-2 focus:ring-[#7C3AED] focus:ring-opacity-50;
+}
+
+/* Custom scrollbar for properties panel */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 3px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* Canvas textarea scrollbar */
+.canvas-textarea-scrollbar {
+  /* Remove all default browser styling */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  
+  /* Remove default selection highlight */
+  -webkit-tap-highlight-color: transparent;
+  
+  /* Scrollbar styling */
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.2) rgba(255, 255, 255, 0.05);
+}
+
+.canvas-textarea-scrollbar::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.canvas-textarea-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 4px;
+}
+
+.canvas-textarea-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+}
+
+.canvas-textarea-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Remove text selection blue highlight - make it subtle */
+.canvas-textarea-scrollbar::selection {
+  background: rgba(255, 255, 255, 0.2);
+  color: inherit;
+}
+
+.canvas-textarea-scrollbar::-moz-selection {
+  background: rgba(255, 255, 255, 0.2);
+  color: inherit;
+}
+
+/* Remove focus ring and any browser default styling */
+.canvas-textarea-scrollbar:focus {
+  outline: none;
+  border: none;
+  box-shadow: none;
+}
+
+/* Override autofill styling */
+.canvas-textarea-scrollbar:-webkit-autofill,
+.canvas-textarea-scrollbar:-webkit-autofill:hover,
+.canvas-textarea-scrollbar:-webkit-autofill:focus {
+  -webkit-text-fill-color: inherit;
+  -webkit-box-shadow: none;
+  transition: background-color 5000s ease-in-out 0s;
+}

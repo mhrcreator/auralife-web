@@ -1,0 +1,39 @@
+﻿
+> auralife-web@2.0.0 build
+> next build
+
+  Γû▓ Next.js 14.2.0
+
+   Creating an optimized production build ...
+ Γ£ô Compiled successfully
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/8) ...
+   Generating static pages (2/8) 
+   Generating static pages (4/8) 
+   Generating static pages (6/8) 
+ Γ£ô Generating static pages (8/8)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                              Size     First Load JS
+Γöî Γùï /                                    3.52 kB         106 kB
+Γö£ Γùï /_not-found                          875 B            88 kB
+Γö£ Γùï /reports                             112 kB          208 kB
+Γö£ Γùï /roadmap                             2.66 kB        99.7 kB
+Γö£ ╞Æ /roadmap/[id]                        9.93 kB         107 kB
+Γö£ Γùï /roles                               3.03 kB         100 kB
+Γö£ ╞Æ /roles/[id]                          2.11 kB         108 kB
+Γö£ ╞Æ /roles/[id]/tasks/[taskId]           1.49 kB         108 kB
+Γö£ Γùï /skills                              3.64 kB         101 kB
+Γö£ ╞Æ /skills/[id]                         2.58 kB         109 kB
+Γöö ╞Æ /skills/[id]/tasks/[taskId]          1.56 kB         108 kB
++ First Load JS shared by all            87.1 kB
+  Γö£ chunks/23-fac5c3aa20c8d9bc.js        31.5 kB
+  Γö£ chunks/fd9d1056-2edb160356b46053.js  53.6 kB
+  Γöö other shared chunks (total)          2 kB
+
+
+Γùï  (Static)   prerendered as static content
+╞Æ  (Dynamic)  server-rendered on demand
+

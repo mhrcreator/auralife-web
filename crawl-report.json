@@ -1,0 +1,395 @@
+{
+  "baseUrl": "http://localhost:3000",
+  "visited": [
+    "http://localhost:3000",
+    "http://localhost:3000/",
+    "http://localhost:3000/skills",
+    "http://localhost:3000/roles",
+    "http://localhost:3000/roadmap",
+    "http://localhost:3000/reports",
+    "http://localhost:3000/roles/8b2ebf19-d1e2-41d1-b667-e5d56e75e6ce",
+    "http://localhost:3000/roles/c5f58c6a-7905-4f2d-b9e4-76f5df82a6cd",
+    "http://localhost:3000/roles/dab57bee-5139-4e15-9746-3d983d1d463d"
+  ],
+  "reports": [
+    {
+      "url": "http://localhost:3000",
+      "status": 200,
+      "console": [
+        {
+          "type": "info",
+          "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+        },
+        {
+          "type": "log",
+          "text": "[HMR] connected"
+        }
+      ],
+      "errors": [],
+      "links": [
+        "http://localhost:3000/",
+        "http://localhost:3000/skills",
+        "http://localhost:3000/roles",
+        "http://localhost:3000/roadmap",
+        "http://localhost:3000/reports"
+      ],
+      "screenshot": "C:\\Users\\USER\\OneDrive\\Desktop\\Web Aplication's\\new aura\\auralife-web-updated\\auralife-web\\crawl-screenshots\\_.png"
+    },
+    {
+      "url": "http://localhost:3000/",
+      "status": 200,
+      "console": [
+        {
+          "type": "info",
+          "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+        },
+        {
+          "type": "log",
+          "text": "[HMR] connected"
+        }
+      ],
+      "errors": [],
+      "links": [
+        "http://localhost:3000/",
+        "http://localhost:3000/skills",
+        "http://localhost:3000/roles",
+        "http://localhost:3000/roadmap",
+        "http://localhost:3000/reports"
+      ],
+      "screenshot": "C:\\Users\\USER\\OneDrive\\Desktop\\Web Aplication's\\new aura\\auralife-web-updated\\auralife-web\\crawl-screenshots\\_.png"
+    },
+    {
+      "url": "http://localhost:3000/skills",
+      "status": 200,
+      "console": [
+        {
+          "type": "info",
+          "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+        },
+        {
+          "type": "log",
+          "text": "[HMR] connected"
+        }
+      ],
+      "errors": [],
+      "links": [
+        "http://localhost:3000/",
+        "http://localhost:3000/skills",
+        "http://localhost:3000/roles",
+        "http://localhost:3000/roadmap",
+        "http://localhost:3000/reports"
+      ],
+      "screenshot": "C:\\Users\\USER\\OneDrive\\Desktop\\Web Aplication's\\new aura\\auralife-web-updated\\auralife-web\\crawl-screenshots\\_skills.png"
+    },
+    {
+      "url": "http://localhost:3000/roles",
+      "status": 200,
+      "console": [
+        {
+          "type": "info",
+          "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+        },
+        {
+          "type": "log",
+          "text": "[HMR] connected"
+        }
+      ],
+      "errors": [],
+      "links": [
+        "http://localhost:3000/",
+        "http://localhost:3000/skills",
+        "http://localhost:3000/roles",
+        "http://localhost:3000/roadmap",
+        "http://localhost:3000/reports",
+        "http://localhost:3000/roles/8b2ebf19-d1e2-41d1-b667-e5d56e75e6ce",
+        "http://localhost:3000/roles/c5f58c6a-7905-4f2d-b9e4-76f5df82a6cd",
+        "http://localhost:3000/roles/dab57bee-5139-4e15-9746-3d983d1d463d"
+      ],
+      "screenshot": "C:\\Users\\USER\\OneDrive\\Desktop\\Web Aplication's\\new aura\\auralife-web-updated\\auralife-web\\crawl-screenshots\\_roles.png"
+    },
+    {
+      "url": "http://localhost:3000/roadmap",
+      "status": 200,
+      "console": [
+        {
+          "type": "info",
+          "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+        },
+        {
+          "type": "log",
+          "text": "[HMR] connected"
+        }
+      ],
+      "errors": [],
+      "links": [
+        "http://localhost:3000/",
+        "http://localhost:3000/skills",
+        "http://localhost:3000/roles",
+        "http://localhost:3000/roadmap",
+        "http://localhost:3000/reports"
+      ],
+      "screenshot": "C:\\Users\\USER\\OneDrive\\Desktop\\Web Aplication's\\new aura\\auralife-web-updated\\auralife-web\\crawl-screenshots\\_roadmap.png"
+    },
+    {
+      "url": "http://localhost:3000/reports",
+      "status": 200,
+      "console": [
+        {
+          "type": "info",
+          "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+        },
+        {
+          "type": "log",
+          "text": "[HMR] connected"
+        }
+      ],
+      "errors": [],
+      "links": [
+        "http://localhost:3000/",
+        "http://localhost:3000/skills",
+        "http://localhost:3000/roles",
+        "http://localhost:3000/roadmap",
+        "http://localhost:3000/reports"
+      ],
+      "screenshot": "C:\\Users\\USER\\OneDrive\\Desktop\\Web Aplication's\\new aura\\auralife-web-updated\\auralife-web\\crawl-screenshots\\_reports.png"
+    },
+    {
+      "url": "http://localhost:3000/roles/8b2ebf19-d1e2-41d1-b667-e5d56e75e6ce",
+      "status": 200,
+      "console": [
+        {
+          "type": "info",
+          "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+        },
+        {
+          "type": "log",
+          "text": "[HMR] connected"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "log",
+          "text": "[Fast Refresh] rebuilding"
+        },
+        {
+          "type": "log",
+          "text": "[Fast Refresh] done in 358ms"
+        }
+      ],
+      "errors": [
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis",
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis",
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis",
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis",
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis",
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis",
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis",
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis",
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis",
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+      ],
+      "links": [
+        "http://localhost:3000/",
+        "http://localhost:3000/skills",
+        "http://localhost:3000/roles",
+        "http://localhost:3000/roadmap",
+        "http://localhost:3000/reports"
+      ],
+      "screenshot": "C:\\Users\\USER\\OneDrive\\Desktop\\Web Aplication's\\new aura\\auralife-web-updated\\auralife-web\\crawl-screenshots\\_roles_8b2ebf19-d1e2-41d1-b667-e5d56e75e6ce.png"
+    },
+    {
+      "url": "http://localhost:3000/roles/c5f58c6a-7905-4f2d-b9e4-76f5df82a6cd",
+      "status": 200,
+      "console": [
+        {
+          "type": "info",
+          "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+        },
+        {
+          "type": "log",
+          "text": "[HMR] connected"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "log",
+          "text": "[Fast Refresh] rebuilding"
+        },
+        {
+          "type": "log",
+          "text": "[Fast Refresh] done in 127ms"
+        }
+      ],
+      "errors": [
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis",
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis",
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis",
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis",
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis",
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis",
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis",
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis",
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis",
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+      ],
+      "links": [
+        "http://localhost:3000/",
+        "http://localhost:3000/skills",
+        "http://localhost:3000/roles",
+        "http://localhost:3000/roadmap",
+        "http://localhost:3000/reports"
+      ],
+      "screenshot": "C:\\Users\\USER\\OneDrive\\Desktop\\Web Aplication's\\new aura\\auralife-web-updated\\auralife-web\\crawl-screenshots\\_roles_c5f58c6a-7905-4f2d-b9e4-76f5df82a6cd.png"
+    },
+    {
+      "url": "http://localhost:3000/roles/dab57bee-5139-4e15-9746-3d983d1d463d",
+      "status": 200,
+      "console": [
+        {
+          "type": "info",
+          "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+        },
+        {
+          "type": "log",
+          "text": "[HMR] connected"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        },
+        {
+          "type": "error",
+          "text": "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+        }
+      ],
+      "errors": [
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis",
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis",
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis",
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis",
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis",
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis",
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis",
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis",
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis",
+        "A param property was accessed directly with `params.id`. `params` is a Promise and must be unwrapped with `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis"
+      ],
+      "links": [
+        "http://localhost:3000/",
+        "http://localhost:3000/skills",
+        "http://localhost:3000/roles",
+        "http://localhost:3000/roadmap",
+        "http://localhost:3000/reports"
+      ],
+      "screenshot": "C:\\Users\\USER\\OneDrive\\Desktop\\Web Aplication's\\new aura\\auralife-web-updated\\auralife-web\\crawl-screenshots\\_roles_dab57bee-5139-4e15-9746-3d983d1d463d.png"
+    }
+  ]
+}

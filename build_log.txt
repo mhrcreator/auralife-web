@@ -1,0 +1,31 @@
+﻿
+> auralife-web@2.0.0 build
+> next build
+
+  Γû▓ Next.js 14.2.0
+
+   Creating an optimized production build ...
+ Γ£ô Compiled successfully
+   Linting and checking validity of types ...
+npm : Failed to compile.
+At line:1 char:49
++ ... ocation auralife-web-updated/auralife-web; npm run build 2>&1 | Out-F ...
++                                                ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Failed to compile.:String) [], Re 
+   moteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+./src/components/common/ActiveTasksIndicator.tsx:23:7
+Type error: Expected 1 arguments, but got 3.
+
+[0m [90m 21 |[39m     [36mconst[39m unsubscribe [33m=[39m 
+useStopwatchStore[33m.[39msubscribe([0m
+[0m [90m 22 |[39m       (state) [33m=>[39m 
+state[33m.[39mactiveTasks[33m,[39m[0m
+[0m[31m[1m>[22m[39m[90m 23 |[39m       (activeTasks) [33m=>[39m {[0m
+[0m [90m    |[39m       [31m[1m^[22m[39m[0m
+[0m [90m 24 |[39m         
+setActiveTasks([33mObject[39m[33m.[39mvalues(activeTasks))[33m;[39m[0m
+[0m [90m 25 |[39m       }[33m,[39m[0m
+[0m [90m 26 |[39m       {[0m

@@ -1,0 +1,16 @@
+
+> auralife-web@2.0.0 dev
+> next dev
+
+  ▲ Next.js 14.2.0
+  - Local:        http://localhost:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.7s
+ ○ Compiling / ...
+ ✓ Compiled / in 4.4s (707 modules)
+ GET / 200 in 4769ms
+ GET / 200 in 4178ms
+ ✓ Compiled in 441ms (358 modules)
+ GET / 200 in 61ms
+ GET / 200 in 55ms

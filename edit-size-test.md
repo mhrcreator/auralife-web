@@ -1,0 +1,161 @@
+- generic:
+  - generic [ref=e1]:
+    - generic [ref=e3]: ○ AURA LIFE
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]: "TASKS: 2"
+        - generic [ref=e7]: │
+        - generic [ref=e8]: "ACTIVE: 2"
+        - generic [ref=e9]: │
+        - generic [ref=e10]: "STREAK: 0d"
+        - generic [ref=e11]: │
+      - generic [ref=e81]: 06:24:29 PM
+      - generic [ref=e12]:
+        - generic [ref=e13]: ●
+        - generic [ref=e14]: ●
+        - generic [ref=e15]: ●
+  - generic [ref=e17]:
+    - generic [ref=e18]: NAVIGATION
+    - navigation [ref=e19]:
+      - link "HOME" [ref=e20] [cursor=pointer]:
+        - /url: /
+        - img [ref=e22]
+        - generic [ref=e25]: HOME
+      - link "SKILLS" [ref=e26] [cursor=pointer]:
+        - /url: /skills
+        - img [ref=e28]
+        - generic [ref=e31]: SKILLS
+      - link "ROLES" [ref=e32] [cursor=pointer]:
+        - /url: /roles
+        - img [ref=e34]
+        - generic [ref=e39]: ROLES
+      - link "ROADMAP" [ref=e40] [cursor=pointer]:
+        - /url: /roadmap
+        - img [ref=e42]
+        - generic [ref=e45]: ROADMAP
+      - link "REPORTS" [ref=e46] [cursor=pointer]:
+        - /url: /reports
+        - img [ref=e48]
+        - generic [ref=e49]: REPORTS
+    - generic [ref=e51]: v2.0.0
+  - main [ref=e52]:
+    - generic [ref=e54]:
+      - generic [ref=e55]:
+        - link "← ROLES" [ref=e56] [cursor=pointer]:
+          - /url: /roles
+          - button "← ROLES" [ref=e57]
+        - heading "🌾 Agriculture" [level=1] [ref=e82]
+      - generic [ref=e59]:
+        - generic [ref=e83]:
+          - generic:
+            - generic [ref=e85]:
+              - button "-" [ref=e86] [cursor=pointer]
+              - generic [ref=e87]: 14px
+              - button "+" [ref=e88] [cursor=pointer]
+              - textbox [ref=e89]: "#ffffff"
+              - button "Save" [ref=e90] [cursor=pointer]
+              - button "Cancel" [ref=e91] [cursor=pointer]
+            - textbox [active] [ref=e92]: Hello World! This is a test message.
+          - generic [ref=e93]: 100%
+        - generic [ref=e94]:
+          - button "↗ SelectV" [ref=e95] [cursor=pointer]:
+            - generic [ref=e96]: ↗
+            - generic: SelectV
+          - button "✋ PanH" [ref=e97] [cursor=pointer]:
+            - generic [ref=e98]: ✋
+            - generic: PanH
+          - button "✏️ PencilP" [ref=e100] [cursor=pointer]:
+            - generic [ref=e101]: ✏️
+            - generic: PencilP
+          - button "◻ EraserE" [ref=e102] [cursor=pointer]:
+            - generic [ref=e103]: ◻
+            - generic: EraserE
+          - button "📝 Sticky Note" [ref=e105] [cursor=pointer]:
+            - generic [ref=e106]: 📝
+            - generic: Sticky Note
+          - button "⬛ RectangleR" [ref=e107] [cursor=pointer]:
+            - generic [ref=e108]: ⬛
+            - generic: RectangleR
+          - button "▢ Rounded" [ref=e109] [cursor=pointer]:
+            - generic [ref=e110]: ▢
+            - generic: Rounded
+          - button "⬤ CircleC" [ref=e111] [cursor=pointer]:
+            - generic [ref=e112]: ⬤
+            - generic: CircleC
+          - button "◆ DiamondD" [ref=e113] [cursor=pointer]:
+            - generic [ref=e114]: ◆
+            - generic: DiamondD
+          - button "T TextT" [ref=e115] [cursor=pointer]:
+            - generic [ref=e116]: T
+            - generic: TextT
+          - button "⬡ Hexagon" [ref=e118] [cursor=pointer]:
+            - generic [ref=e119]: ⬡
+            - generic: Hexagon
+          - button "⬜ Pill" [ref=e120] [cursor=pointer]:
+            - generic [ref=e121]: ⬜
+            - generic: Pill
+          - button "▱ Parallelogram" [ref=e122] [cursor=pointer]:
+            - generic [ref=e123]: ▱
+            - generic: Parallelogram
+          - button "▲ Triangle Up" [ref=e124] [cursor=pointer]:
+            - generic [ref=e125]: ▲
+            - generic: Triangle Up
+          - button "▼ Triangle Down" [ref=e126] [cursor=pointer]:
+            - generic [ref=e127]: ▼
+            - generic: Triangle Down
+          - button "⭐ Star" [ref=e128] [cursor=pointer]:
+            - generic [ref=e129]: ⭐
+            - generic: Star
+          - button "☁️ Cloud" [ref=e130] [cursor=pointer]:
+            - generic [ref=e131]: ☁️
+            - generic: Cloud
+          - button "🏷️ Tag" [ref=e132] [cursor=pointer]:
+            - generic [ref=e133]: 🏷️
+            - generic: Tag
+          - button "💊 Capsule" [ref=e134] [cursor=pointer]:
+            - generic [ref=e135]: 💊
+            - generic: Capsule
+          - button "→ Arrow Right" [ref=e137] [cursor=pointer]:
+            - generic [ref=e138]: →
+            - generic: Arrow Right
+          - button "← Arrow Left" [ref=e139] [cursor=pointer]:
+            - generic [ref=e140]: ←
+            - generic: Arrow Left
+          - button "↑ Arrow Up" [ref=e141] [cursor=pointer]:
+            - generic [ref=e142]: ↑
+            - generic: Arrow Up
+          - button "↓ Arrow Down" [ref=e143] [cursor=pointer]:
+            - generic [ref=e144]: ↓
+            - generic: Arrow Down
+          - button "♥ Heart" [ref=e145] [cursor=pointer]:
+            - generic [ref=e146]: ♥
+            - generic: Heart
+          - button "↔ ConnectA" [ref=e148] [cursor=pointer]:
+            - generic [ref=e149]: ↔
+            - generic: ConnectA
+          - button "Color" [ref=e151] [cursor=pointer]
+          - button "Stroke 2px" [ref=e153] [cursor=pointer]
+          - button "Stroke 4px" [ref=e155] [cursor=pointer]
+          - button "Stroke 8px" [ref=e157] [cursor=pointer]
+          - button "Stroke 14px" [ref=e159] [cursor=pointer]
+          - button "−" [ref=e162] [cursor=pointer]
+          - button "FIT" [ref=e163] [cursor=pointer]
+          - button "+" [ref=e164] [cursor=pointer]
+          - button "↩" [ref=e166] [cursor=pointer]
+        - generic [ref=e167]:
+          - generic [ref=e168]: diamond
+          - generic [ref=e169]: ·
+          - generic [ref=e170]: double-click to edit
+          - generic [ref=e171]: ·
+          - generic [ref=e172]: scroll to zoom
+      - generic [ref=e64]:
+        - generic [ref=e65]:
+          - button "ALL" [ref=e66] [cursor=pointer]
+          - button "PENDING" [ref=e67] [cursor=pointer]
+          - button "ACTIVE" [ref=e68] [cursor=pointer]
+          - button "COMPLETED" [ref=e69] [cursor=pointer]
+          - button "OVERDUE" [ref=e70] [cursor=pointer]
+        - button "+ ADD TASK" [ref=e71] [cursor=pointer]
+  - button "Open Next.js Dev Tools" [ref=e77] [cursor=pointer]:
+    - img [ref=e78]
+  - alert [ref=e173]
